@@ -1,0 +1,31 @@
+﻿# ── .NET Backend ──────────────────────────────
+**/bin/
+**/obj/
+*.user
+*.suo
+.vs/
+*.db
+*.db-shm
+*.db-wal
+appsettings.Development.json
+
+# ── Web Frontend ──────────────────────────────
+**/web-frontend/node_modules/
+**/web-frontend/dist/
+**/web-frontend/.env.local
+**/web-frontend/.env.*.local
+
+# ── Mobile App ────────────────────────────────
+**/mobile-app/node_modules/
+**/mobile-app/.expo/
+**/mobile-app/dist/
+**/mobile-app/.env.local
+**/mobile-app/.env.*.local
+**/mobile-app/android/
+**/mobile-app/ios/
+
+# ── General ───────────────────────────────────
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
